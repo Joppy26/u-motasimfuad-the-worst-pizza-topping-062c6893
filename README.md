@@ -10,6 +10,10 @@ A deterministic program that writes one funny line pitching the worst pizza topp
 
 > New topping: a whole raw onion on your pizza, so it bullies you into crying before the first bite.
 
+## Why it works
+
+A raw onion already makes your eyes water before you even taste it, so putting a whole one on a pizza means the topping attacks you before the first bite. Calling it a bully flips the usual pitch: instead of promising flavour, the topping is bragging about making you cry.
+
 ## Run it
 
 ```sh
